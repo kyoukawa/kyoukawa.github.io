@@ -5,3 +5,15 @@
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
 @import "minimal-mistakes";
+
+/* 无侧栏：正文居中，宽度适中 */
+.page__content {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.archive {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
