@@ -1,0 +1,72 @@
+# ---------- 基本 ----------
+lang: zh-CN
+timezone: Asia/Shanghai
+title: Kyoukawa
+tagline: 随便写点
+description: >-
+  写代码，也读书。记录值得慢慢想的东西。
+
+url: "https://kyoukawa.is-a.dev"
+baseurl: ""
+
+# ---------- 主题 ----------
+theme: jekyll-theme-chirpy
+theme_mode:            # 留空=跟随系统；可写 light / dark
+
+# ---------- 作者 / 社交 ----------
+github:
+  username: kyoukawa
+
+social:
+  name: Kyoukawa
+  email: ""
+  links: []
+
+# ---------- 文章 ----------
+toc: true
+comments:
+  provider:            # 留空=关闭评论
+paginate: 10
+
+# ---------- 构建 ----------
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-paginate
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-include-cache
+  - jekyll-archives
+
+kramdown:
+  footnote_backlink: "&#8617;&#xfe0e;"
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: false
+      toc: true
+
+# ---------- 归档 / 分类 ----------
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - tools
+  - README.md
+  - LICENSE
