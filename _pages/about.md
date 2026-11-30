@@ -1,7 +1,6 @@
 ---
-title: 关于
-icon: fas fa-info-circle
-order: 4
+permalink: /about/
+title: "关于"
 ---
 
 写代码，也读书。这里放长一点的、值得慢慢想的东西。
@@ -10,4 +9,4 @@ order: 4
 - **读书**：读完留下的一句话
 - **随笔**：想不清楚就先写下来
 
-> 更完整的笔记库在 [kb.is-a.dev](https://kb.is-a.dev/)，那边是知识库，这边是博客。
+> 更完整的笔记库在 [kb.is-a.dev](https://kb.is-a.dev/)：那边是知识库，这边是博客。

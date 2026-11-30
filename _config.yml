@@ -1,72 +1,72 @@
-# ---------- 基本 ----------
-lang: zh-CN
-timezone: Asia/Shanghai
-title: Kyoukawa
-tagline: 随便写点
-description: >-
-  写代码，也读书。记录值得慢慢想的东西。
-
+# ===== 基本 =====
+locale: "zh-CN"
+title: "Kyoukawa"
+name: "Kyoukawa"
+description: "写代码，也读书。记录值得慢慢想的东西。"
 url: "https://kyoukawa.is-a.dev"
-baseurl: ""
+repository: "kyoukawa/kyoukawa.is-a.dev"
 
-# ---------- 主题 ----------
-theme: jekyll-theme-chirpy
-theme_mode:            # 留空=跟随系统；可写 light / dark
+# ===== 主题（GitHub Pages 内置构建只支持白名单插件，故用 remote_theme）=====
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "default"
 
-# ---------- 作者 / 社交 ----------
-github:
-  username: kyoukawa
-
-social:
-  name: Kyoukawa
-  email: ""
+# ===== 作者 =====
+author:
+  name: "Kyoukawa"
+  avatar: ""
+  bio: "写代码，也读书"
+  location: ""
   links: []
 
-# ---------- 文章 ----------
-toc: true
-comments:
-  provider:            # 留空=关闭评论
+# ===== 站点行为 =====
+search: true
+search_full_content: true
+breadcrumbs: true
+words_per_minute: 300
 paginate: 10
+paginate_path: "/page:num/"
+timezone: "Asia/Shanghai"
+show_date: true
+read_time: true
+share: true
+related: true
 
-# ---------- 构建 ----------
-markdown: kramdown
-highlighter: rouge
+# ===== 白名单插件 =====
 plugins:
   - jekyll-paginate
-  - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
   - jekyll-include-cache
-  - jekyll-archives
 
-kramdown:
-  footnote_backlink: "&#8617;&#xfe0e;"
-  syntax_highlighter_opts:
-    block:
-      line_numbers: true
+# ===== 分类 / 标签页 =====
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
 
+# ===== 默认值 =====
 defaults:
   - scope:
       path: ""
       type: posts
     values:
-      layout: post
-      comments: false
-      toc: true
+      layout: single
+      author_profile: true
+      read_time: true
+      share: true
+      related: true
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
 
-# ---------- 归档 / 分类 ----------
-jekyll-archives:
-  enabled: [categories, tags]
-  layouts:
-    category: category
-    tag: tag
-  permalinks:
-    tag: /tags/:name/
-    category: /categories/:name/
+include:
+  - _pages
 
 exclude:
-  - "*.gem"
-  - "*.gemspec"
-  - tools
   - README.md
-  - LICENSE
+  - vendor
