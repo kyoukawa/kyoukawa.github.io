@@ -4,7 +4,7 @@ title: "Kyoukawa"
 name: "Kyoukawa"
 description: "写代码，也读书。记录值得慢慢想的东西。"
 url: "https://kyoukawa.is-a.dev"
-repository: "kyoukawa/kyoukawa.is-a.dev"
+repository: "kyoukawa/kyoukawa.github.io"
 
 # ===== 主题（GitHub Pages 内置构建只支持白名单插件，故用 remote_theme）=====
 remote_theme: "mmistakes/minimal-mistakes@4.26.2"
@@ -16,7 +16,10 @@ author:
   avatar: ""
   bio: "写代码，也读书"
   location: ""
-  links: []
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/kyoukawa"
 
 # ===== 站点行为 =====
 search: false
